@@ -524,9 +524,9 @@ Empowering students through data-driven learning, coding excellence, and placeme
 
 # Author
 
-## Developed & Managed By
+## Maintained By
 
-### Pramodh Vamshi Balla
+### UmaShankar Ayitipamula
 
 Founder & Lead Developer of MEDHA CODE TRACK
 
@@ -546,8 +546,9 @@ Responsibilities:
 ### Contact
 
 - Email: pramodhvamshi@gmail.com
-- GitHub: https://github.com/pramodhvamshi
-- LinkedIn: https://linkedin.com/in/pramodh-vamshi-balla
+- GitHub: https://github.com/UmaShankar270
+
+- Linkedin:https://www.linkedin.com/in/umashankar-ayitipamula-4aaa4432a/
 
 > MEDHA CODE TRACK was conceptualized, designed, developed, and is actively maintained by Pramodh Vamshi Balla to support Medha Charitable Trust students in tracking coding progress, improving consistency, and enhancing placement readiness through data-driven analytics.
 
