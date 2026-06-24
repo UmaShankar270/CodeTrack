@@ -2,6 +2,8 @@
 
 ### v1.0 Beta
 
+🚀 **Live Demo:** https://medhacodetrack-api.vercel.app/
+
 **Track Coding Progress. Measure Growth. Enable Success.**
 
 MEDHA CODE TRACK is a centralized coding analytics and student performance platform built exclusively for **Medha Charitable Trust**.
@@ -9,6 +11,29 @@ MEDHA CODE TRACK is a centralized coding analytics and student performance platf
 The platform enables students to track their coding journey across multiple competitive programming platforms while providing curriculum coordinators with powerful analytics, performance insights, placement-readiness indicators, and engagement tracking.
 
 ---
+
+# Live Deployment
+
+### Production URL
+
+https://medhacodetrack-api.vercel.app/
+
+### Features Available
+
+* Student Authentication
+* Coding Profile Management
+* LeetCode Integration
+* GeeksForGeeks Integration
+* CodeChef Integration
+* GitHub Analytics
+* Coding Heatmaps
+* Leaderboards
+* Resume Builder
+* Coordinator Analytics
+* Placement Readiness Tracking
+
+---
+
 
 # Overview
 
