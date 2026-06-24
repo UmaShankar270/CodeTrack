@@ -2,7 +2,7 @@
 
 ### v1.0 Beta
 
-🚀 **Live Demo:** https://medhacodetrack-api.vercel.app/
+🚀 **Live Demo:** https://medhacodetrack.vercel.app/
 
 **Track Coding Progress. Measure Growth. Enable Success.**
 
